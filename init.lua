@@ -27,6 +27,7 @@ local additionalAIC = {}
 local transactions = require("transactions").new({
   additional = additionalAIC,
   validate = Personality.getAndValidateAicValue,
+  isWarning = Personality.isValidationWarning,
   index = function(field) return Personality.aiFieldIndex[field] end,
   read = function(aiType, index) return readInteger(getAIStartAddress(aiType) + index * 4) end,
   write = function(aiType, index, value) writeInteger(getAIStartAddress(aiType) + index * 4, value) end,
