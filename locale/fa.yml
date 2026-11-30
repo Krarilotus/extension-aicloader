@@ -1,4 +1,6 @@
 general: بارگذار AIC
+stability: پایداری
+debugging: اشکال‌زدایی
 failureHandling_descr: "اعتبارسنجی تنظیمات هوش مصنوعی"
 failureHandling_log: "ثبت هشدار در گزارش"
 failureHandling_message: "هشدار برای مقادیر نامعتبر و نمایش خطاهای نوع"

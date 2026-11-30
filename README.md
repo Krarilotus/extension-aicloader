@@ -23,16 +23,6 @@ These options are provided to be set in the GUI:
 
 ### Lua-Exports
 
-AIC Tactics' native code uses the Loader's resolved personality table instead of
-locating it independently. Modules that need native access can call
-`getNativeAICLayout()` (since 1.1.4) to obtain a fresh
-`{version=1, address, characters=16, stride=676}` descriptor. `address` is the
-first AI character's record, resolved by the same owner as `getAICValue` and
-personality updates. The descriptor is available before `afterInit`; native
-values are meaningful only at their normal game lifecycle. This module-only API
-does not authorize bypassing Loader validation or transactional setters and is
-not added to the public plugin API.
-
 The Lua exports are parameters and functions accessible through the module object. These are `self` calls and need to be called as `modules.aicloader:function(...)`.
 
 * `void setAICValue(aiType, aicField, aicValue, failureHandlingOverride)`  
@@ -102,13 +92,9 @@ Neither API authorizes unsynchronized live simulation changes.
 
 ### Prepared personality updates
 
-AIC Tactics can apply recruitment rules from a personality alongside the game's
-AIC values. It validates the whole personality before either part changes, so
-a rejected recruitment rule cannot leave new game values paired with old rules.
-
 `registerAICUpdateProvider(owner, provider)` registers one module-owned update
-participant, once at setup. It is a module API, not a plugin API. Existing AI
-Swapper and file callers continue to use `overwriteAIC`; no second loader is
+participant, once at setup. It is a module API, not a plugin API. Existing
+callers continue to use `overwriteAIC`; no second loader is
 needed. The participant has two functions:
 
 * `handles(aiType, changes, resetting)` returns true when the personality needs

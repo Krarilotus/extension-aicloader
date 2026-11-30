@@ -1,4 +1,6 @@
 general: AIC-betöltő
+stability: Stabilitás
+debugging: Hibakeresés
 failureHandling_descr: "MI-beállítások ellenőrzése"
 failureHandling_log: "Figyelmeztetés naplózása"
 failureHandling_message: "Figyelmeztetés érvénytelen értékeknél, típushibák megjelenítése"

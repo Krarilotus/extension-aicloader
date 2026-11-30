@@ -1,4 +1,6 @@
 general: AIC 加载器
+stability: 稳定性
+debugging: 调试
 failureHandling_descr: "AI 设置校验"
 failureHandling_log: "记录警告"
 failureHandling_message: "对无效值发出警告，并显示类型错误"

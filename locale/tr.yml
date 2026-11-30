@@ -1,4 +1,6 @@
 general: AIC yükleyici
+stability: Kararlılık
+debugging: Hata ayıklama
 failureHandling_descr: "Yapay zekâ ayarlarının doğrulanması"
 failureHandling_log: "Uyarıyı günlüğe yaz"
 failureHandling_message: "Geçersiz değerlerde uyar, tür hatalarını göster"
