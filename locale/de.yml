@@ -1,4 +1,4 @@
-general: AIC-Lader
+general: AIC Loader
 failureHandling_descr: "Prüfung der KI-Einstellungen"
 failureHandling_log: "Warnung protokollieren"
 failureHandling_message: "Bei ungültigen Werten warnen, Typfehler anzeigen"
