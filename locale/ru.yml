@@ -1,0 +1,10 @@
+general: Загрузчик AIC
+stability: Стабильность
+debugging: Отладка
+failureHandling_descr: "Проверка настроек ИИ"
+failureHandling_log: "Записать предупреждение в журнал"
+failureHandling_message: "Предупреждать о недопустимых значениях и показывать ошибки типа"
+failureHandling_abort: "Остановить загрузку"
+tags.ai: ИИ
+tags.aic: Поведение ИИ
+tags.tools: Инструменты

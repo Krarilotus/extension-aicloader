@@ -1,0 +1,10 @@
+general: Cargador AIC
+stability: Estabilidad
+debugging: Depuración
+failureHandling_descr: "Validación de los ajustes de la IA"
+failureHandling_log: "Registrar una advertencia"
+failureHandling_message: "Advertir de valores no válidos y mostrar errores de tipo"
+failureHandling_abort: "Detener la carga"
+tags.ai: IA
+tags.aic: Comportamiento de IA
+tags.tools: Herramientas
