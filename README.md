@@ -53,6 +53,10 @@ Not recommended to use. An index might get overridden multiple times. Try to use
 Adds an completely new AIC value for the loader to handle.  
 `aicField` functions as an identifier for this setting, while `handlerFunction` receives the AI slot index and the provided value. The actual value handling needs to happen at the side of the provider. If the `handlerFunction` is set to `nil`, the new AIC value is removed. `resetFunction` will always receive an AI slot index starting from 1 (Rat) to 16 (Abbot) and needs to reset the value to the default for this slot.
 
+* `table getNativeAICLayout()`  
+Returns `{version=1, address, characters=16, stride=676}` for modules that read the AI personality records natively. `address` is the first AI's record, resolved by the loader. Returns nil when the personality table was not found. Available before `afterInit`. Writes still go through the setters above.  
+This function is not available for plugins.
+
 
 ### Exclusive additional field registration
 
