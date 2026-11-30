@@ -5,5 +5,9 @@ author: gynt, TheRedDaemon
 meta:
   version: 1.0.0
 type: module
+tags:
+- ai
+- aic
+- tools
 dependencies:
   framework: ^3.0.8

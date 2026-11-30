@@ -1,0 +1,8 @@
+general: AIC yükleyici
+failureHandling_descr: "Yapay zekâ ayarlarının doğrulanması"
+failureHandling_log: "Uyarıyı günlüğe yaz"
+failureHandling_message: "Geçersiz değerlerde uyar, tür hatalarını göster"
+failureHandling_abort: "Yüklemeyi durdur"
+tags.ai: Yapay zekâ
+tags.aic: Yapay zekâ davranışı
+tags.tools: Araçlar

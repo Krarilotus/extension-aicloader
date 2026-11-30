@@ -1,0 +1,8 @@
+general: بارگذار AIC
+failureHandling_descr: "اعتبارسنجی تنظیمات هوش مصنوعی"
+failureHandling_log: "ثبت هشدار در گزارش"
+failureHandling_message: "هشدار برای مقادیر نامعتبر و نمایش خطاهای نوع"
+failureHandling_abort: "توقف بارگذاری"
+tags.ai: هوش مصنوعی
+tags.aic: رفتار هوش مصنوعی
+tags.tools: ابزارها

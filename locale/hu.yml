@@ -1,0 +1,8 @@
+general: AIC-betöltő
+failureHandling_descr: "MI-beállítások ellenőrzése"
+failureHandling_log: "Figyelmeztetés naplózása"
+failureHandling_message: "Figyelmeztetés érvénytelen értékeknél, típushibák megjelenítése"
+failureHandling_abort: "Betöltés leállítása"
+tags.ai: MI
+tags.aic: MI-viselkedés
+tags.tools: Eszközök

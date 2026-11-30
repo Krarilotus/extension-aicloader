@@ -1,0 +1,8 @@
+general: AIC-Lader
+failureHandling_descr: "Prüfung der KI-Einstellungen"
+failureHandling_log: "Warnung protokollieren"
+failureHandling_message: "Bei ungültigen Werten warnen, Typfehler anzeigen"
+failureHandling_abort: "Laden abbrechen"
+tags.ai: KI
+tags.aic: KI-Verhalten
+tags.tools: Werkzeuge

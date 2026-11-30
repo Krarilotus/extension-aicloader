@@ -1,0 +1,8 @@
+general: AIC 加载器
+failureHandling_descr: "AI 设置校验"
+failureHandling_log: "记录警告"
+failureHandling_message: "对无效值发出警告，并显示类型错误"
+failureHandling_abort: "停止加载"
+tags.ai: 人工智能
+tags.aic: AI 行为
+tags.tools: 工具

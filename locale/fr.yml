@@ -1,0 +1,8 @@
+general: Chargeur AIC
+failureHandling_descr: "Vérification des réglages de l'IA"
+failureHandling_log: "Consigner un avertissement"
+failureHandling_message: "Avertir des valeurs invalides et afficher les erreurs de type"
+failureHandling_abort: "Arrêter le chargement"
+tags.ai: IA
+tags.aic: Comportement IA
+tags.tools: Outils
