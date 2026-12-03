@@ -59,8 +59,14 @@ local function reportUpdateFailure(message, failureHandlingOverride, reason)
   end
 end
 
+local AICharacterTitle = {}
+for name, index in pairs(AICharacterName) do
+  AICharacterTitle[index] = name:sub(1, 1) .. name:sub(2):lower()
+end
+
 -- With applied set, the reason describes the value that was written instead.
 local function fieldFailureReporter(aiType, action, failureHandlingOverride)
+  aiType = AICharacterTitle[aiType] or aiType
   return function(field, reason, applied)
     local printable, text = pcall(tostring, reason)
     text = printable and text or "(error without a message)"
